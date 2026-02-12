@@ -1,0 +1,1 @@
+Projet de M1 en programmation réseau qui consiste en l'établissement d'un réseau de machines connectées par internet. Chaque machine peut demander au réseau de l'aider dans le calcul d'une séquence d'opérations qui seront équitablement réparties entre les machines avant que les résultats ne soient envoyés à la machine d'origine.
